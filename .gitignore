@@ -1,0 +1,11 @@
+# Datos del curso: NO se suben (enunciado E3, seccion 3)
+base_E3/
+datos/
+*.zip
+*.csv
+!verificaciones/*.csv
+salida/
+salida_*/
+.Rhistory
+.RData
+__pycache__/
